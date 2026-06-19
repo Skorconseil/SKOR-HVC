@@ -9,6 +9,7 @@
   "platform": "27.0.0.0",
   "runtime": "16.1",
   "target": "Cloud",
+  "showMyCode": true,
   "idRanges": [
     {
       "from": 50100,
