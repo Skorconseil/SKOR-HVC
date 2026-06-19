@@ -1,0 +1,28 @@
+pageextension 50103 "InventoryPickLinesExt" extends "Invt. Pick Subform"
+{
+    layout
+    {
+        addafter(Quantity)
+        {
+            field("SO Qty. Ordered"; Rec."SO Qty. Ordered")
+            {
+                ApplicationArea = Warehouse;
+                Caption = 'SO Qty. Ordered';
+                ToolTip = 'Specifies the original quantity ordered on the linked sales order line.';
+                StyleExpr = QtyMismatchStyle;
+            }
+        }
+    }
+
+    var
+        QtyMismatchStyle: Text;
+
+    trigger OnAfterGetRecord()
+    begin
+        Rec.CalcFields("SO Qty. Ordered");
+        if (Rec."SO Qty. Ordered" <> 0) and (Rec.Quantity <> Rec."SO Qty. Ordered") then
+            QtyMismatchStyle := 'Unfavorable'
+        else
+            QtyMismatchStyle := 'None';
+    end;
+}
