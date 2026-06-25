@@ -6,7 +6,7 @@
       "type": "al",
       "request": "launch",
       "environmentType": "Sandbox",
-      "environmentName": "DEV_SANDBOX_30_05_2026",
+      "environmentName": "DEV_25_06_2026",
       "tenant": "4716c05c-714e-41a5-8d5f-52559653750b",
       "startupObjectId": 7377,
       "startupObjectType": "Page"
