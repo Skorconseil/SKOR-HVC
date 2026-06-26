@@ -1,6 +1,8 @@
 # Skor HVC - Inventory Pick
 
-Version application : `1.0.0.2`
+Version application : `1.0.0.3`
+
+Politique source : telechargement du code source autorise via `resourceExposurePolicy.allowDownloadingSource = true`.
 
 Projet AL : `C:\Users\guillaume\Documents\SKOR CONSEIL\HVC\Inventory Pick`
 
